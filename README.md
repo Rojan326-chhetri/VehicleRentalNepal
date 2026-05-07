@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vehicle Rental Nepal 🚗🏔️
 
 A production-ready full-stack platform for vehicle rental, repair, and modification services in Nepal — built with load-balanced backend architecture.
@@ -201,3 +202,6 @@ Set environment variables from `.env.example`.
 
 #### Database → MongoDB Atlas
 Update `MONGODB_URI` in backend environment.
+=======
+# VehicleRentalNepal
+>>>>>>> 4e0aa401958e399ff65741a210f4be5329a939f5
